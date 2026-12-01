@@ -1,0 +1,15 @@
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\bin\Debug\net8.0\Dozator.Servisi.deps.json
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\bin\Debug\net8.0\Dozator.Servisi.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\bin\Debug\net8.0\Dozator.Servisi.pdb
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\bin\Debug\net8.0\Dozator.Data.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\bin\Debug\net8.0\Dozator.Data.pdb
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.csproj.AssemblyReference.cache
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.AssemblyInfoInputs.cache
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.AssemblyInfo.cs
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.csproj.CoreCompileInputs.cache
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator..E94795C3.Up2Date
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\refint\Dozator.Servisi.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\Dozator.Servisi.pdb
+C:\Users\tamar\Desktop\Dozator\Dozator.Servisi\obj\Debug\net8.0\ref\Dozator.Servisi.dll

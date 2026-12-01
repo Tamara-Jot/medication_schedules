@@ -1,0 +1,11 @@
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\bin\Debug\net8.0\Dozator.Data.deps.json
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\bin\Debug\net8.0\Dozator.Data.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\bin\Debug\net8.0\Dozator.Data.pdb
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\Dozator.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\Dozator.Data.AssemblyInfoInputs.cache
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\Dozator.Data.AssemblyInfo.cs
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\Dozator.Data.csproj.CoreCompileInputs.cache
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\Dozator.Data.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\refint\Dozator.Data.dll
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\Dozator.Data.pdb
+C:\Users\tamar\Desktop\Dozator\Dozator.Data\obj\Debug\net8.0\ref\Dozator.Data.dll

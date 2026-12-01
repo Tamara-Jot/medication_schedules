@@ -1,0 +1,15 @@
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\bin\Debug\net8.0\Termini.Servisi.deps.json
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\bin\Debug\net8.0\Termini.Servisi.dll
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\bin\Debug\net8.0\Termini.Servisi.pdb
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\bin\Debug\net8.0\Termini.Data.dll
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\bin\Debug\net8.0\Termini.Data.pdb
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.csproj.AssemblyReference.cache
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.AssemblyInfoInputs.cache
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.AssemblyInfo.cs
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.csproj.CoreCompileInputs.cache
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini..B17A11ED.Up2Date
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.dll
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\refint\Termini.Servisi.dll
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\Termini.Servisi.pdb
+C:\Users\tamar\Desktop\Termini\Termini.Servisi\obj\Debug\net8.0\ref\Termini.Servisi.dll
